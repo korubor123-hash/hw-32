@@ -416,3 +416,46 @@ a {
     background-color: bisque;
     color: rgb(104, 57, 10);
 }
+.d26 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px
+}
+
+.i11,
+.i12,
+.i13,
+.i14,
+.i15,
+.i16 {
+    width: 350px;
+    height: 220px;
+    border-radius: 15px;
+
+}
+
+.d27 {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px
+}
+
+.c10,
+.c11,
+.c12 {
+    padding: 20px;
+    border-radius: 15px;
+    background: rgb(255, 253, 248)
+}
+
+.p17,
+.p18,
+.p19 {
+    min-height: 55px;
+    margin-bottom:15px;
+    color: rgb(105, 89, 74);
+    font-size: 15px;
+    line-height: 1.5
+}
