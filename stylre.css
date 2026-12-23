@@ -8,9 +8,11 @@
     background: rgb(250, 242, 231);
     color: rgb(48, 35, 27);
 }
-header{
+
+header {
     background-color: rgb(48, 16, 16);
 }
+
 a {
     color: rgb(139, 108, 41);
     text-decoration: none
@@ -45,11 +47,12 @@ a {
     color: rgb(225, 211, 194);
     font-size: 15px
 }
-.a6{
-   margin-left: 540px;
-   background-color: blanchedalmond;
-   border-radius: 40px;
-   padding:10px;
+
+.a6 {
+    margin-left: 540px;
+    background-color: blanchedalmond;
+    border-radius: 40px;
+    padding: 10px;
 }
 
 .s1,
@@ -67,7 +70,7 @@ a {
 }
 
 .t1 {
-    margin-bottom:20px;
+    margin-bottom: 20px;
     font-size: 60px;
     line-height: 1.0;
     color: rgb(48, 17, 17);
@@ -104,4 +107,99 @@ a {
 .i1 {
     width: 500px;
     border-radius: 60%;
+}
+
+.s2 {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 55px 28px
+}
+
+.t2 {
+    margin: 10px 0 28px;
+    text-align: center;
+    font-size: 34px;
+    font-weight: normal
+}
+
+.d5 {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 28px
+}
+
+.b2 {
+    padding: 9px 22px;
+    border: 1px solid rgb(218, 204, 185);
+    border-radius: 24px;
+    background: rgb(250, 246, 239);
+    color: rgb(93, 72, 55);
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer
+}
+
+.d6 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px
+}
+
+.c1,
+.c2,
+.c3 {
+    border-radius: 20px;
+    background: rgb(255, 253, 249);
+    box-shadow: 0 4px 14px rgba(73, 48, 30, .08);
+}
+
+.i2,
+.i3,
+.i4 {
+    display: block;
+    width: 400px;
+    height: 290px;
+}
+
+.t3,
+.t5,
+.t7 {
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+
+.p2,
+.p3,
+.p4 {
+    margin: 0 0 15px;
+    color: rgb(145, 126, 108);
+    font-size: 12px;
+}
+
+.d8,
+.d10,
+.d12 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.d7,
+.d9,
+.d11 {
+    padding: 15px;
+}
+
+.b3,
+.b4,
+.b5 {
+    width: 35px;
+    height: 35px;
+    align-content: center;
+    text-align: center;
+    border-radius: 50%;
+    background: rgb(139, 74, 48);
+    color: rgb(255, 248, 238);
 }
