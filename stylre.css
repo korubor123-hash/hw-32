@@ -142,6 +142,7 @@ a {
 
 .d6 {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
     gap: 20px
@@ -159,7 +160,7 @@ a {
 .i3,
 .i4 {
     display: block;
-    width: 400px;
+    width: 380px;
     height: 290px;
 }
 
@@ -202,4 +203,61 @@ a {
     border-radius: 50%;
     background: rgb(139, 74, 48);
     color: rgb(255, 248, 238);
+}
+
+.b6,
+.b7,
+.b8 {
+    width: 35px;
+    height: 35px;
+    align-content: center;
+    text-align: center;
+    border-radius: 50%;
+    background: rgb(139, 74, 48);
+    color: rgb(255, 248, 238);
+}
+
+.p5,
+.p6,
+.p7 {
+    margin-bottom: 15px;
+    color: rgb(145, 126, 108);
+    font-size: 12px;
+}
+
+.t9,
+.t11,
+.t13 {
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+
+.d13,
+.d15,
+.d17 {
+    padding: 15px;
+}
+
+.i5,
+.i6,
+.i7 {
+    display: block;
+    width: 380px;
+    height: 290px;
+}
+
+.c4,
+.c5,
+.c6 {
+    border-radius: 20px;
+    background: rgb(255, 253, 249);
+    box-shadow: 0 4px 15px rgba(73, 48, 30, .08);
+}
+
+.d14,
+.d16,
+.d18 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
 }
