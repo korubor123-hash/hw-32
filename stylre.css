@@ -299,3 +299,49 @@ a {
     margin: 0;
     font-size: 13px
 }
+
+.s3 {
+    width: 1180px;
+    margin: 0 auto;
+    padding: 55px 30px;
+}
+
+.t17 {
+    margin: 10px 0 30px;
+    text-align: center;
+    font-size: 35px;
+}
+
+.c7,
+.c8,
+.c9 {
+    text-align: center
+}
+
+.i8,
+.i9,
+.i10 {
+    width: 350px;
+    height: 330px;
+    border-radius: 20px;
+}
+
+.t18,
+.t19,
+.t20 {
+    margin: 15px 0 5px;
+    font-size: 20px;
+}
+.d22{
+    display: flex;
+    gap: 20px;
+}
+.p13,
+.p14,
+.p15 {
+    color: rgb(145, 126, 108);
+    font-size: 13px
+}
+.div00{
+    display: flex;
+}
