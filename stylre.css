@@ -416,6 +416,7 @@ a {
     background-color: bisque;
     color: rgb(104, 57, 10);
 }
+
 .d26 {
     display: flex;
     flex-wrap: wrap;
@@ -454,8 +455,58 @@ a {
 .p18,
 .p19 {
     min-height: 55px;
-    margin-bottom:15px;
+    margin-bottom: 15px;
     color: rgb(105, 89, 74);
     font-size: 15px;
     line-height: 1.5
 }
+
+.input {
+    background-color: rgb(113, 70, 14);
+    padding: 40px;
+    border-radius: 20px;
+
+}
+
+.h2 {
+    color: white;
+    margin-bottom: 30px;
+    font-size: 38px;
+}
+
+input,
+select {
+    width: 250px;
+    height: 40px;
+    border-radius: 30px;
+    border: none;
+    padding: 10px;
+
+}
+
+#se {
+    height: 60px;
+    width: 200px;
+}
+
+.b19 {
+    width: 100px;
+    padding: 20px;
+    background-color: rgb(246, 204, 152);
+    border-radius: 30px;
+}
+
+footer {
+    display: block;
+    width:1265px ;
+    height: 150px;
+    text-align: center;
+    background-color: rgb(63, 38, 28);
+    align-content: center;
+}
+.h3{
+    color:rgb(246, 204, 152) ;
+}
+ .p0{
+    color: rgb(246, 204, 152);
+ }
